@@ -23,9 +23,13 @@ This repository provides foundational scripts and analytical frameworks for secu
 * [ ] **Risk Management & Simulations:** Monte Carlo simulations for portfolio future-value forecasting and Value at Risk (VaR) assessment.
 
 ---
+## 📈 Theoretical Frameworks Used
+This project implements and builds upon several key economic and quantitative finance theories:
+Modern Portfolio Theory (MPT): Maximizing expected return for a given level of risk based on the mathematics of diversification.
+Capital Asset Pricing Model (CAPM): Determining the theoretically required rate of return for an asset based on its systematic risk ($\beta$).
+Quantitative Technical Trading: Using lag-optimized indicators to detect trend reversals and signal rebalancing intervals.
 
 ## 📁 Repository Structure
-
 ```text
 ├── data/                  # Raw and processed historical market data (CSV/JSON)
 ├── notebooks/             # Jupyter notebooks for exploratory data analysis (EDA)
@@ -35,9 +39,3 @@ This repository provides foundational scripts and analytical frameworks for secu
 │   └── utils/             # Helper modules for data fetching and mathematical transforms
 ├── requirements.txt       # Project dependencies
 └── README.md              # Project documentation
-
-## 📈 Theoretical Frameworks Used
-This project implements and builds upon several key economic and quantitative finance theories:
-Modern Portfolio Theory (MPT): Maximizing expected return for a given level of risk based on the mathematics of diversification.
-Capital Asset Pricing Model (CAPM): Determining the theoretically required rate of return for an asset based on its systematic risk ($\beta$).
-Quantitative Technical Trading: Using lag-optimized indicators to detect trend reversals and signal rebalancing intervals.
